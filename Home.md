@@ -77,19 +77,19 @@ This is the version used in UPPAAL 3.4 Beta 3.
 
 ## Downloads
 
-*   [libutap-0.94.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.94.tar.gz)
-*   [libutap-0.93.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.93.tar.gz)
-*   [libutap-0.92.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.92.tar.gz)
-*   [libutap-0.91.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.91.tar.gz)
-*   [libutap-0.90.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.90.tar.gz)
-*   [libutap-0.80.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.80.tar.gz)
-*   [libutap-0.70.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.70.tar.gz)
-*   [libutap-0.60.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.60.tar.gz)
-*   [libutap-0.50.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.50.tar.gz)
-*   [libutap-0.40.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.40.tar.gz)
-*   [libutap-0.30.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.30.tar.gz)
-*   [libutap-0.20.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.20.tar.gz)
-*   [libutap-0.10.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.10.tar.gz)
+*   [libutap-0.94.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.94.tar.gz)
+*   [libutap-0.93.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.93.tar.gz)
+*   [libutap-0.92.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.92.tar.gz)
+*   [libutap-0.91.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.91.tar.gz)
+*   [libutap-0.90.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.90.tar.gz)
+*   [libutap-0.80.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.80.tar.gz)
+*   [libutap-0.70.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.70.tar.gz)
+*   [libutap-0.60.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.60.tar.gz)
+*   [libutap-0.50.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.50.tar.gz)
+*   [libutap-0.40.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.40.tar.gz)
+*   [libutap-0.30.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.30.tar.gz)
+*   [libutap-0.20.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.20.tar.gz)
+*   [libutap-0.10.tar.gz](https://people.cs.aau.dk/~marius/utap/libutap-0.10.tar.gz)
 
 ## Requirements
 
