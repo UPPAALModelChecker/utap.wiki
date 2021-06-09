@@ -4,11 +4,11 @@ The Uppaal Timed Automata Parser Library (<tt>libutap</tt>) is the parser librar
 
 ## News
 
-*   **March 20th, 2019: Version 0.94 released. [Download.](libutap-0.94.tar.gz)**
+*   **March 20th, 2019: Version 0.94 released. [Download.](https://people.cs.aau.dk/~marius/utap/libutap-0.94.tar.gz)**
 
     This is a snapshot of UTAP from UPPAAL pre-release of 4.1.20.
 
-*   **October 5th, 2015: Version 0.93 released. [Download.](libutap-0.93.tar.gz)**
+*   **October 5th, 2015: Version 0.93 released. [Download.](https://people.cs.aau.dk/~marius/utap/libutap-0.93.tar.gz)**
 
     This is a snapshot of UTAP from UPPAAL pre-release of 4.1.20. Highlights of this release include:
 
