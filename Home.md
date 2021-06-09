@@ -1,9 +1,27 @@
 # Uppaal Timed Automata Parser Library
 
-The Uppaal Timed Automata Parser Library (<tt>libutap</tt>) is the parser library used by [UPPAAL](http://www.uppaal.com). It is distributed separately from UPPAAL under the LGPL license. On this page you can find the source code of the library and some documentation.
+The Uppaal Timed Automata Parser Library (<tt>libutap</tt>) is the parser library used by [UPPAAL](http://www.uppaal.org). It is distributed separately from UPPAAL under the LGPL license. On this page you can find the source code of the library and some documentation.
 
 ## News
 
+*   **March 20th, 2019: Version 0.94 released. [Download.](libutap-0.94.tar.gz)**
+
+    This is a snapshot of UTAP from UPPAAL pre-release of 4.1.20.
+
+*   **October 5th, 2015: Version 0.93 released. [Download.](libutap-0.93.tar.gz)**
+
+    This is a snapshot of UTAP from UPPAAL pre-release of 4.1.20. Highlights of this release include:
+
+    *   Fixed tracer utility with respect to newer GUI trace format.
+    *   Fixed pretty printer of embedded queries.
+
+*   **March 30th, 2015: Version 0.92 released.**
+
+    This is a snapshot of UTAP in the latest development version of UPPAAL. Highlights of this release include:
+
+    *   SMC extensions.
+    *   Integrated queries into main model document.
+    *   Various bug fixes.
 *   **February 22nd, 2007: Version 0.91 released.**
 
     This is a snapshot of UTAP in the latest development version of UPPAAL. Highlights of this release include:
@@ -27,7 +45,7 @@ The Uppaal Timed Automata Parser Library (<tt>libutap</tt>) is the parser librar
 
 *   **November 23rd, 2005: Version 0.80 released.**
 
-    This is the version used in UPPAAL 3.6 Alpha 1\. It contains a lot of bug fixes since version 0.70\. Likely there are some API incompatibilities, but it should not be hard to adapt your program to version 0.80\. Notice that configure now accepts the --enable-cora option to enable the extensions used by [UPPAAL CORA](http://www.cs.aau.dk/~behrmann/cora/).
+    This is the version used in UPPAAL 3.6 Alpha 1\. It contains a lot of bug fixes since version 0.70\. Likely there are some API incompatibilities, but it should not be hard to adapt your program to version 0.80\. Notice that configure now accepts the --enable-cora option to enable the extensions used by [UPPAAL CORA](http://people.cs.aau.dk/~adavid/cora/).
 
 *   **February 17th, 2005: Version 0.70 released.**
 
@@ -59,16 +77,19 @@ This is the version used in UPPAAL 3.4 Beta 3.
 
 ## Downloads
 
-*   [libutap-0.91.tar.gz](libutap-0.91.tar.gz)
-*   [libutap-0.90.tar.gz](libutap-0.90.tar.gz)
-*   [libutap-0.80.tar.gz](libutap-0.80.tar.gz)
-*   [libutap-0.70.tar.gz](libutap-0.70.tar.gz)
-*   [libutap-0.60.tar.gz](libutap-0.60.tar.gz)
-*   [libutap-0.50.tar.gz](libutap-0.50.tar.gz)
-*   [libutap-0.40.tar.gz](libutap-0.40.tar.gz)
-*   [libutap-0.30.tar.gz](libutap-0.30.tar.gz)
-*   [libutap-0.20.tar.gz](libutap-0.20.tar.gz)
-*   [libutap-0.10.tar.gz](libutap-0.10.tar.gz)
+*   [libutap-0.94.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.94.tar.gz)
+*   [libutap-0.93.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.93.tar.gz)
+*   [libutap-0.92.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.92.tar.gz)
+*   [libutap-0.91.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.91.tar.gz)
+*   [libutap-0.90.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.90.tar.gz)
+*   [libutap-0.80.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.80.tar.gz)
+*   [libutap-0.70.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.70.tar.gz)
+*   [libutap-0.60.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.60.tar.gz)
+*   [libutap-0.50.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.50.tar.gz)
+*   [libutap-0.40.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.40.tar.gz)
+*   [libutap-0.30.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.30.tar.gz)
+*   [libutap-0.20.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.20.tar.gz)
+*   [libutap-0.10.tar.gz](http://people.cs.aau.dk/~marius/utap/libutap-0.10.tar.gz)
 
 ## Requirements
 
@@ -100,6 +121,7 @@ The following documentation of the library is available at the moment:
 
 *   [Language guide](syntax.html)
 *   [README](README)
+*   [ChangeLog](ChangeLog)
 *   [API](api/)
 
 ## Traces
@@ -117,4 +139,4 @@ or
 
 ## Links
 
-Visit us at our [UPPAAL page](http://www.uppaal.com).
+Visit us at our [UPPAAL page](http://www.uppaal.org).
