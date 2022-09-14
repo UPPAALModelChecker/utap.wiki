@@ -1,7 +1,7 @@
 # Introduction
 In this document we descrive the XTA format of Uppaal 4.x and the Uppaal Timed Automata Parser library (libutap).
 
-## File Formats
+# File Formats
 UPPAAL 3.4 and 4.x support three different file formats.
 * The TA file format is the oldest of the three formats. It is a clear text, human readable describtion of a network of timed automata. In this description, an automaton is called a process. The format does not handle templates.
 * The XTA format is very similar to the TA format, except that processes are really parameterised templates that can be instantiated to form processes. It is supported by the GUI since version 3.0 and by the verification engine since version 3.4.
@@ -11,7 +11,7 @@ All of the file formats exist in a 3.x and a 4.x version: The 4.x version introd
 
 Notice that the XML file format might change before UPPAAL 4.x is released.
 
-## Syntax
+# Syntax
 The 4.x version of the syntax has been enriched with a number of C constructs. In fact, it is easier to state which parts of C will not be allowed in UPPAAL. Pointers and recursive functions will not be allowed. Data types are limited to UPPAAL style bounded integers, booleans, arrays and structs (besides the usual clock, chan and constant types). The feature to specify the bit-width of fields in a struct will not be supported. Enumeration and union types are not supported. The goto statement is not allowed. The use of the comma expression is limited to certain special cases. The bitwise negation operator is not allowed (it is incompatible with UPPAAL's bounded integers). For booleans, the C++ bool data type is supported. Also, C++ style reference types will be supported in function parameters. All other features of C are allowed.
 
 The new syntax is not compatible with the syntax of UPPAAL 3.x. Requiring backwards compatibility made the language ambiguous and was dropped. Instead, UPPAAL 4.x will support the old syntax via an option.
@@ -31,12 +31,12 @@ The use of `:=` as the assignment symbol has been deprecated in favor of the C-s
 - Process Instantiations.
 The use of `:=` as the instantiation symbol has been deprecated in favor of the C-style `=` symbol.
 
-## BNF
+# BNF
 The BNF is split into an BNF for the old syntax and one for the new syntax (although some productions in the new syntax are also used in the old syntax).
 
 The lexical analyser used depends on the syntax parsed. The keywords `true`, `false`, `for`, `while`, `do`, `break`, `continue`, `switch`, `if`, `else`, `case`, `default`, `return`, `typedef`, and `struct` are not recognized by the lexical analyzer for the old syntax. Also `const` is not recognized as a prefix. Finally, the ASSIGNMENT token in the old syntax is `:=` whereas it is `=` in the new syntax.
 
-### BNF for the 3.x TA/XTA format
+## BNF for the 3.x TA/XTA format
 ```ebnf
           OldXTA ::= <OldDeclaration> * <Instantiation>* <System>  
   OldDeclaration ::= <VariableDecl> | <OldConstDecl> | <OldProcDecl>
@@ -64,7 +64,7 @@ OldTransitionOpt ::= OldTransition | '->' ID <OldTransBody>
         OldGuard ::= 'guard' <Expression> (',' <Expression>)* ';'
 ```
 
-### BNF for the 4.x XTA format
+## BNF for the 4.x XTA format
 ```ebnf
             XTA ::= <Declaration>* <Instantiation>* <System>  
     Declaration ::= <FunctionDecl> | <VariableDecl> | <TypeDecl> | <ProcDecl>
@@ -102,7 +102,7 @@ OldTransitionOpt ::= OldTransition | '->' ID <OldTransBody>
      TypeIdList ::= ID <ArrayDecl>*
 ```
 
-### BNF for variable declarations
+## BNF for variable declarations
 ```ebnf
    VariableDecl ::= <Type> <DeclId> (',' <DeclId>)* ';'
          DeclId ::= ID <ArrayDecl>* [ ASSIGNMENT <Initialiser> ]
@@ -121,7 +121,7 @@ OldTransitionOpt ::= OldTransition | '->' ID <OldTransBody>
           Range ::= '[' <Expression> ',' <Expression> ']'
 ```
 
-### BNF for statements
+## BNF for statements
 ```ebnf
     Block ::= '{' ( <VariableDecl> | <TypeDecl> )* <Statement>* '}'
 Statement ::= <Block>
@@ -142,7 +142,7 @@ Case      ::= 'case' <Expression> ':' <Statement>*
            |  'default' ':' <Statement>*
 ```
 
-### BNF for expressions
+## BNF for expressions
 ```ebnf
    ExprList ::= <Expression> ( ',' <Expression> )*
  Expression ::= ID
