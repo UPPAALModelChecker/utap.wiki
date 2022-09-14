@@ -119,7 +119,7 @@ You may want to specify an alternative installation path using the <tt>--prefix<
 
 The following documentation of the library is available at the moment:
 
-*   [Language Guide](../Language-Guide)
+*   [Language Guide](Language-Guide)
 *   [README](README)
 *   [ChangeLog](ChangeLog)
 *   [API](api/)
