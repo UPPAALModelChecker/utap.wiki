@@ -99,7 +99,7 @@ You need the following tools and libraries on your system in order to compile an
 *   [libxml2](http://www.xmlsoft.org) (2.6.10 or newer)
 *   [GNU make](http://www.gnu.org) (3.79 works fine; other versions of make may work, but have not been tested)
 *   [flex](http://www.gnu.org) - optional (2.5.4a works fine)
-*   [bison](http://www.gnu.org) - optional (at least version 2.0)
+*   [bison](http://www.gnu.org) - (3.6.0 or newer)
 *   [gperf](http://www.gnu.org) - optional (2.7.2 works fine)
 *   [doxygen](http://www.doxygen.org) - optional (1.3-rc3 works fine)
 *   [Boost C++ Libraries](http://www.boost.org) (versions 1.32 and 1.33 work fine)
